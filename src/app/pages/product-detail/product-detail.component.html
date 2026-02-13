@@ -1,0 +1,25 @@
+<div class="product-detail container">
+  @if (loading) {
+    <h5 class="product-detail__loading">Loading...</h5>
+  }
+
+  @if (!loading) {
+    <h1 class="product-detail__title">{{ product?.title }}</h1>
+
+    <div class="product-detail__grid">
+      <div class="product-detail__media">
+        <img class="product-detail__image" [src]="product?.image" [alt]="product?.title || 'Product image'">
+      </div>
+
+      <div class="product-detail__info">
+        <p class="product-detail__description">{{ product?.description }}</p>
+        <p class="product-detail__price">{{ product?.price | currency }}</p>
+
+        <div class="product-detail__actions">
+          <button class="btn btn--primary" type="button">Add to cart</button>
+          <button class="btn btn--ghost" type="button">Wishlist</button>
+        </div>
+      </div>
+    </div>
+  }
+</div>

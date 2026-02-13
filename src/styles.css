@@ -1,0 +1,6 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+  background: #192449;      /* azul marino profundo */
+  color: #e5e7eb;           /* texto claro */
+  min-height: 100%;
+}

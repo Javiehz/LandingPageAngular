@@ -1,0 +1,113 @@
+
+.container {
+  max-width: 1100px;
+  padding: 0 1rem;
+  margin-inline: auto;
+}
+
+.product-detail {
+  padding-block: 2rem;
+  background-color: lightgrey;
+}
+
+.product-detail__loading {
+  color: #6b7280;
+  font-weight: 500;
+  letter-spacing: .2px;
+}
+
+.product-detail__title {
+  font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+}
+
+.product-detail__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.product-detail__media {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.product-detail__image {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.product-detail__info {
+  display: grid;
+  gap: .75rem;
+}
+
+.product-detail__description {
+  color: #374151; 
+  line-height: 1.6;
+  margin: 0;
+}
+
+.product-detail__price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: .5rem 0 1rem 0;
+}
+
+.product-detail__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+
+.btn {
+  --btn-bg: #111827;
+  --btn-color: #fff;
+  --btn-border: #111827;
+  --btn-bg-hover: #0b1220;
+  --btn-shadow: 0 1px 2px rgba(0,0,0,.08), 0 2px 8px rgba(0,0,0,.06);
+
+  appearance: none;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  border-radius: 10px;
+  padding: .65rem 1rem;
+  font-weight: 600;
+  letter-spacing: .2px;
+  cursor: pointer;
+  box-shadow: var(--btn-shadow);
+  transition: transform .05s ease, background .2s ease, box-shadow .2s ease, color .2s ease, border-color .2s ease;
+}
+.btn:hover { background: var(--btn-bg-hover); transform: translateY(-1px); cursor:grab;}
+.btn:active { transform: translateY(0); }
+
+
+@media (prefers-color-scheme: dark) {
+
+  .product-detail {
+    color: #00507e;        
+  }
+
+  .product-detail__description {
+    color: #00507e;      
+  }
+
+  .product-detail__price {
+    color: #00507e;       
+  }
+
+  .product-detail__media {
+    background: #0f172a;   
+    border-color: #1e293b;
+  }
+}

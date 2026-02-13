@@ -1,0 +1,33 @@
+<div class="products-list container">
+  <h1 class="products-list__title">Those are our products:</h1>
+
+  <div class="table-wrapper">
+    <table class="table">
+      <thead class="table__head">
+        <tr>
+          <th scope="col" class="table__th">#</th>
+          <th scope="col" class="table__th">Product</th>
+          <th scope="col" class="table__th">Price</th>
+          <th scope="col" class="table__th table__th--description">Description</th>
+          <th scope="col" class="table__th table__th--actions">Details</th>
+        </tr>
+      </thead>
+
+      <tbody class="table__body">
+        @for (product of productList; track $index) {
+          <tr class="table__row">
+            <th scope="row" class="table__cell table__cell--id">{{ product.id }}</th>
+            <td class="table__cell">{{ product.title }}</td>
+            <td class="table__cell table__cell--price">{{ product.price | currency }}</td>
+            <td class="table__cell table__cell--description">{{ product.description }}</td>
+            <td class="table__cell table__cell--actions">
+              <button type="button" class="btn btn--primary table__btn" (click)="navegate(product.id)">
+                Details
+              </button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

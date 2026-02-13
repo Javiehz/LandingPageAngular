@@ -1,0 +1,23 @@
+<nav class="navbar">
+  <div class="navbar__container">
+
+    <a class="navbar__brand" routerLink="/">JaviEStore</a>
+
+    <input id="menu-toggle" class="navbar__checkbox" type="checkbox" />
+    <label for="menu-toggle" class="navbar__toggler">
+      <span></span>
+    </label>
+
+    <ul class="navbar__menu">
+      <li><a routerLink="home" [ngClass]="{active: menuOption == 'home'}" (click)="onOption('home')">Home</a></li>
+      <li><a routerLink="products" [ngClass]="{active: menuOption == 'products'}" (click)="onOption('products')">Products</a></li>
+      <li><a routerLink="contact" [ngClass]="{active: menuOption == 'contact'}" (click)="onOption('contact')">Contact</a></li>
+    </ul>
+
+  </div>
+  
+</nav>
+
+
+<router-outlet></router-outlet>
+  
